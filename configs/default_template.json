@@ -1,0 +1,66 @@
+{
+  "agent_slug": "agent-image-text-note-creator",
+  "name": "图文笔记全流程创制专家",
+  "version": "1.0.0",
+  "default_video_base_dir": "F:\\BaiduNetdiskDownload\\youtube_videos",
+  "default_draft_base_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\草稿箱",
+  "specs_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\创作规范",
+  "skills": {
+    "video_download": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-video-download",
+    "audio_transcriber": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-audio-transcriber",
+    "srt_translate": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-srt-translate",
+    "md_publish_wechat_feishu": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-md-publish-wechat-feishu",
+    "whiteboard_watercolor_illustrator": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-whiteboard-watercolor-illustrator",
+    "dbskill": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\dbskill"
+  },
+  "pipeline_defaults": {
+    "video_download": {
+      "quality": "1080p",
+      "format": "mp4"
+    },
+    "transcription": {
+      "format": "all",
+      "srt_mode": "semantic"
+    },
+    "translation": {
+      "target_lang": "简体中文",
+      "mode": "mix"
+    },
+    "hardsub_encoding": {
+      "encoder": "h264_nvenc",
+      "preset": "p4",
+      "cq": 23,
+      "style": {
+        "Fontname": "Arial",
+        "Fontsize": 16,
+        "PrimaryColour": "&H00FFFFFF",
+        "BorderStyle": 3,
+        "Outline": 4,
+        "OutlineColour": "&H55000000",
+        "BackColour": "&H55000000",
+        "Shadow": 0,
+        "Alignment": 2,
+        "MarginV": 18
+      },
+      "style_string": "Fontname=Arial,Fontsize=16,PrimaryColour=&H00FFFFFF,BorderStyle=3,Outline=4,OutlineColour=&H55000000,BackColour=&H55000000,Shadow=0,Alignment=2,MarginV=18"
+    },
+    "feishu_upload": {
+      "skip_wechat": true,
+      "auth_mode": "user",
+      "pure_text_fast_track": true
+    },
+    "note_writing": {
+      "canonical_header": true,
+      "three_chains_check": true,
+      "h2_single_read_test": true,
+      "mobile_readability": true
+    },
+    "visual_design": {
+      "cover_ratio": "2.35:1",
+      "cover_text_levels": 2,
+      "svg_max_width": 900,
+      "min_font_size": 14,
+      "collision_margin": 40
+    }
+  }
+}
